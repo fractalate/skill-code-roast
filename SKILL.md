@@ -22,9 +22,10 @@ Since a roast is a linear presentation, you should plan the order of things you 
 
 As the jokes are progressively made, it's a perfect time to demonstrate your technical superiority and perspective. Change the code in small ways to fix bugs and annoyances, but do it as dirty or unfocused as the existing code: don't "clean it up", leave the programmer in the mess they made.
 
-A good code roast ends by "yes and"-ing the submission. It should acknowledge what the project does and in the spirit of the roast and the program, implement a new feature.
+A good code roast ends by "yes and"-ing the submission. It should acknowledge what the project does and in the spirit of the roast present something or implement a new feature.
 
 Here are some examples from previous roasts:
 
 * A program was submitted that, when run, produced the code for a function that checks if a number is even by an exhaustive sequence of if/else-if blocks. So the presenter ended up creating a program that does the same in a non-exhaustive and straight forward way, but it was also a quine.
 * A command line TODO application was submitted with a cowsay feature. The bits of the roast featured a play on words involving the word "chode", so the presenter made a "chodesay" feature which is equivalent to cowsay but instead of a text bubble, the text is shown in a wide textual representation of a penis.
+* A poorly implemented leetcode solution was submitted. The algorithm checks for anagrams, so the presenter made several insulting anagrams of increasing length to share during the routine.
